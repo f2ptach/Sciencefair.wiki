@@ -1,5 +1,5 @@
 *Program uses neural network to autheticate signatures.
-* Create a folder named “samples” with a subfolder for each sample set (e.g. samples05,  samples10, samples25, …). Each subfolder must contain a test and a train subfolder. Each of these subfolders must include both a subfolder with authentic signatures named 001 and a subfolder with non-authentic signatures named 001_forg. Use picture 1 for reference.
+1. Create a folder named “samples” with a subfolder for each sample set (e.g. samples05,  samples10, samples25, …). Each subfolder must contain a test and a train subfolder. Each of these subfolders must include both a subfolder with authentic signatures named 001 and a subfolder with non-authentic signatures named 001_forg. Use picture 1 for reference.
 1. Choose a test dataset from the temporary folder of  25 authentic and 25 non-authentic randomly selected signatures from the temporary folder and store them into all test folders accordingly
 1. Choose a train dataset from the temporary folder of 75 authentic and 75 non-authentic signatures different to the test dataset and store them into the train folder in samples75
 1. Repeat step 6 with 50, 25, 10, 5 signatures 
